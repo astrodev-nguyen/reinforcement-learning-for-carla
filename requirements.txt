@@ -1,0 +1,26 @@
+# Core dependencies
+torch>=1.9.0
+torchvision>=0.10.0
+numpy>=1.21.0
+opencv-python>=4.5.0
+
+# CARLA dependencies
+carla>=0.9.13
+
+# Reinforcement Learning
+stable-baselines3>=1.5.0
+gymnasium>=0.29.0
+
+# Visualization and UI
+pygame>=2.0.0
+matplotlib>=3.4.0
+tensorboard>=2.7.0
+
+# Utilities
+rich>=10.0.0
+tqdm>=4.62.0
+pathlib2>=2.3.0
+
+# Optional: For better performance
+# cupy-cuda11x  # If using CUDA 11.x
+# cupy-cuda12x  # If using CUDA 12.x 
