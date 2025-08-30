@@ -1,4 +1,4 @@
-# �� CARLA SAC Training with VAE
+# CARLA SAC Training with VAE
 
 Pipeline training SAC (Soft Actor-Critic) agent để lái xe tự động trong môi trường mô phỏng CARLA, sử dụng VAE (Variational Autoencoder) để trích xuất đặc trưng từ ảnh camera.
 
